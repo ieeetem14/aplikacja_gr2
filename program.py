@@ -3,7 +3,6 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Rectangle, Polygon, Ellipse
 import random
 
-
 st.set_page_config(page_title="Świąteczna Kartka", page_icon="🎄", layout="centered")
 
 st.title("Interaktywna Kartka Świąteczna z Mikołajem")
@@ -122,6 +121,12 @@ rysuj_prostokat(4.8, 3.55, 0.4, 0.4, czarny)
 
 # Głowa
 rysuj_kolo(5, 6.6, 1.15, kolor_skory)
+
+# Białe włosy po bokach głowy
+rysuj_kolo(3.8, 6.8, 0.35, bialy)
+rysuj_kolo(3.7, 6.5, 0.35, bialy)
+rysuj_kolo(6.2, 6.8, 0.35, bialy)
+rysuj_kolo(6.3, 6.5, 0.35, bialy)
 
 # Biała broda (dynamiczna wysokość i pozycja y zależne od długości)
 ax.add_patch(Ellipse((5, 6.6 - (dlugosc_brody / 2)), 2.0, dlugosc_brody, color=bialy))
